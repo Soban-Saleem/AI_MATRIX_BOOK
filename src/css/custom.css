@@ -1,0 +1,247 @@
+/**
+ * AI Matrix Book - Custom Styles
+ * Matrix-themed styling for the book presentation
+ */
+
+/* Import fonts */
+@import url('https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700;900&family=Source+Code+Pro:wght@300;400;600&display=swap');
+
+/* Root variables for Matrix theme */
+:root {
+  --ifm-color-primary: #00ff00;
+  --ifm-color-primary-dark: #00dd00;
+  --ifm-color-primary-darker: #00cc00;
+  --ifm-color-primary-darkest: #00aa00;
+  --ifm-color-primary-light: #33ff33;
+  --ifm-color-primary-lighter: #44ff44;
+  --ifm-color-primary-lightest: #66ff66;
+  --ifm-code-font-size: 95%;
+  --docusaurus-highlighted-code-line-bg: rgba(0, 255, 0, 0.1);
+  
+  /* Matrix color scheme */
+  --matrix-green: #00ff00;
+  --matrix-dark-green: #008800;
+  --matrix-black: #000000;
+  --matrix-dark-gray: #111111;
+  --matrix-gray: #333333;
+}
+
+/* Dark theme adjustments */
+[data-theme='dark'] {
+  --ifm-color-primary: #00ff00;
+  --ifm-color-primary-dark: #00dd00;
+  --ifm-color-primary-darker: #00cc00;
+  --ifm-color-primary-darkest: #00aa00;
+  --ifm-color-primary-light: #33ff33;
+  --ifm-color-primary-lighter: #44ff44;
+  --ifm-color-primary-lightest: #66ff66;
+  
+  --ifm-background-color: #000000;
+  --ifm-background-surface-color: #111111;
+  --ifm-navbar-background-color: #000000;
+  --ifm-footer-background-color: #000000;
+}
+
+/* Typography - Matrix style */
+.navbar__title,
+.menu__link,
+h1, h2, h3, h4, h5, h6 {
+  font-family: 'Orbitron', monospace;
+  font-weight: 700;
+}
+
+/* Code and monospace elements */
+code, pre, .token {
+  font-family: 'Source Code Pro', monospace;
+}
+
+/* Matrix glow effect for primary elements */
+.navbar__title {
+  color: var(--matrix-green);
+  text-shadow: 0 0 10px var(--matrix-green);
+}
+
+/* Hero section styling */
+.hero {
+  background: linear-gradient(135deg, #000000 0%, #001100 100%);
+  color: var(--matrix-green);
+}
+
+.hero__title {
+  font-family: 'Orbitron', monospace;
+  font-weight: 900;
+  text-shadow: 0 0 20px var(--matrix-green);
+  animation: matrixGlow 2s ease-in-out infinite alternate;
+}
+
+@keyframes matrixGlow {
+  from { text-shadow: 0 0 20px var(--matrix-green); }
+  to { text-shadow: 0 0 30px var(--matrix-green), 0 0 40px var(--matrix-dark-green); }
+}
+
+/* Sidebar styling */
+.menu {
+  background-color: var(--matrix-black);
+}
+
+.menu__link {
+  color: var(--matrix-green);
+  border-left: 2px solid transparent;
+  transition: all 0.3s ease;
+}
+
+.menu__link:hover {
+  background-color: var(--matrix-dark-gray);
+  border-left-color: var(--matrix-green);
+  color: var(--matrix-green);
+  text-shadow: 0 0 5px var(--matrix-green);
+}
+
+.menu__link--active {
+  background-color: var(--matrix-dark-gray);
+  border-left-color: var(--matrix-green);
+  color: var(--matrix-green);
+  font-weight: bold;
+}
+
+/* Content area styling */
+.markdown {
+  color: #ffffff;
+}
+
+.markdown h1, .markdown h2, .markdown h3, .markdown h4, .markdown h5, .markdown h6 {
+  color: var(--matrix-green);
+  text-shadow: 0 0 5px var(--matrix-green);
+}
+
+/* Code blocks */
+.prism-code {
+  background-color: var(--matrix-black) !important;
+  border: 1px solid var(--matrix-dark-green);
+}
+
+.token.operator,
+.token.entity,
+.token.url {
+  color: var(--matrix-green);
+}
+
+/* Links */
+.markdown a {
+  color: var(--matrix-green);
+  text-decoration: none;
+  transition: all 0.3s ease;
+}
+
+.markdown a:hover {
+  color: var(--matrix-green);
+  text-shadow: 0 0 5px var(--matrix-green);
+  text-decoration: underline;
+}
+
+/* Tables */
+.markdown table {
+  border-collapse: collapse;
+  border: 1px solid var(--matrix-dark-green);
+}
+
+.markdown th,
+.markdown td {
+  border: 1px solid var(--matrix-dark-green);
+  padding: 8px 12px;
+}
+
+.markdown th {
+  background-color: var(--matrix-dark-gray);
+  color: var(--matrix-green);
+  font-weight: bold;
+}
+
+/* Blockquotes */
+.markdown blockquote {
+  border-left: 4px solid var(--matrix-green);
+  background-color: var(--matrix-dark-gray);
+  color: #ffffff;
+}
+
+/* Announcement bar - Matrix style */
+.announcementBar_mb9D {
+  background-color: var(--matrix-black);
+  color: var(--matrix-green);
+  font-family: 'Source Code Pro', monospace;
+  animation: matrixScroll 20s linear infinite;
+}
+
+@keyframes matrixScroll {
+  0% { transform: translateX(100%); }
+  100% { transform: translateX(-100%); }
+}
+
+/* Footer */
+.footer {
+  background-color: var(--matrix-black);
+  border-top: 1px solid var(--matrix-dark-green);
+}
+
+.footer__title {
+  color: var(--matrix-green);
+  font-family: 'Orbitron', monospace;
+}
+
+.footer__link-item {
+  color: #cccccc;
+  transition: all 0.3s ease;
+}
+
+.footer__link-item:hover {
+  color: var(--matrix-green);
+  text-shadow: 0 0 5px var(--matrix-green);
+}
+
+/* Pagination */
+.pagination-nav__link {
+  border: 1px solid var(--matrix-dark-green);
+  background-color: var(--matrix-dark-gray);
+  color: var(--matrix-green);
+  transition: all 0.3s ease;
+}
+
+.pagination-nav__link:hover {
+  border-color: var(--matrix-green);
+  box-shadow: 0 0 10px rgba(0, 255, 0, 0.3);
+  text-decoration: none;
+}
+
+/* Image styling */
+.markdown img {
+  border: 1px solid var(--matrix-dark-green);
+  border-radius: 4px;
+  box-shadow: 0 0 10px rgba(0, 255, 0, 0.2);
+}
+
+/* Matrix digital rain effect for decoration (subtle) */
+.matrix-bg::before {
+  content: '';
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background-image: 
+    radial-gradient(circle at 25% 25%, rgba(0, 255, 0, 0.02) 1px, transparent 1px),
+    radial-gradient(circle at 75% 75%, rgba(0, 255, 0, 0.02) 1px, transparent 1px);
+  background-size: 50px 50px;
+  z-index: -1;
+  pointer-events: none;
+}
+
+/* Responsive adjustments */
+@media screen and (max-width: 768px) {
+  .hero__title {
+    font-size: 2.5rem;
+  }
+  
+  .navbar__title {
+    font-size: 1.2rem;
+  }
+}
